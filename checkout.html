@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — HomisePro</title>
+<meta name="description" content="Secure checkout at HomisePro.">
+<link rel="canonical" href="https://homisepro.com/checkout.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomisePro">
+<meta property="og:title" content="Checkout — HomisePro">
+<meta property="og:description" content="Secure checkout at HomisePro.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1546072255-7364230a18ba?auto=format&fit=crop&w=1400&q=75">
+<meta name="theme-color" content="#2E4636">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<meta name="robots" content="noindex">
+</head>
+<body data-page="checkout">
+<a class="skip" href="#main">Skip to content</a>
+<div class="ticker" aria-label="Store announcements"><div class="ticker-track"><span>Free US shipping on orders $75+</span><span>30-day easy returns</span><span>Ships in 1–2 business days</span><span>Secure checkout</span><span>Small-batch, thoughtfully sourced</span><span>Free US shipping on orders $75+</span><span>30-day easy returns</span><span>Ships in 1–2 business days</span><span>Secure checkout</span><span>Small-batch, thoughtfully sourced</span><span>Free US shipping on orders $75+</span><span>30-day easy returns</span><span>Ships in 1–2 business days</span><span>Secure checkout</span><span>Small-batch, thoughtfully sourced</span><span>Free US shipping on orders $75+</span><span>30-day easy returns</span><span>Ships in 1–2 business days</span><span>Secure checkout</span><span>Small-batch, thoughtfully sourced</span></div></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <button class="menu-toggle" aria-label="Open menu"><i></i><i></i><i></i></button>
+    <nav class="nav-left" aria-label="Shop">
+      <a href="shop.html">Shop all</a>
+      <a href="shop.html?cat=ceramics">Ceramics</a>
+      <a href="shop.html?cat=textiles">Textiles</a>
+      <a href="shop.html?cat=candles">Candles</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="HomisePro home">homise<span>pro</span></a>
+    <nav class="nav-right" aria-label="Site">
+      <a href="about.html">Our story</a>
+      <a href="faq.html">Help</a>
+      <button class="cart-btn" data-open-cart aria-label="Open shopping bag">Bag <span class="cart-count">0</span></button>
+    </nav>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <button class="close">Close ✕</button>
+  <a href="index.html">Home</a><a href="shop.html">Shop all</a><a href="shop.html?cat=ceramics">Ceramics</a>
+  <a href="shop.html?cat=textiles">Textiles</a><a href="shop.html?cat=candles">Candles</a><a href="shop.html?cat=wall">Wall &amp; Mirrors</a>
+  <a href="about.html">Our story</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+</nav>
+<main id="main">
+
+<div class="test-banner"><b>Test mode</b> — payments are simulated, no real charges. Use card <code>4242 4242 4242 4242</code>, any future date, any CVC. (Decline test: <code>4000 0000 0000 0002</code>)</div>
+<section class="wrap co-layout" id="coMain">
+  <form id="coForm" novalidate>
+    <div class="co-error" id="coError" role="alert"></div>
+    <div class="co-step"><h3><span class="n">1</span>Contact</h3>
+      <div class="fields"><div class="f half"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@email.com"><span class="err-msg"></span></div><div class="f half"><label for="phone">Phone <span style='font-weight:400;color:var(--ink-soft)'>(optional)</span></label><input id="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555"><span class="err-msg"></span></div></div>
+    </div>
+    <div class="co-step"><h3><span class="n">2</span>Shipping address</h3>
+      <div class="fields">
+        <div class="f half"><label for="fname">First name</label><input id="fname" type="text" autocomplete="given-name" placeholder=""><span class="err-msg"></span></div><div class="f half"><label for="lname">Last name</label><input id="lname" type="text" autocomplete="family-name" placeholder=""><span class="err-msg"></span></div>
+        <div class="f "><label for="addr1">Street address</label><input id="addr1" type="text" autocomplete="address-line1" placeholder="123 Main St"><span class="err-msg"></span></div><div class="f "><label for="addr2">Apt, suite, etc. <span style='font-weight:400;color:var(--ink-soft)'>(optional)</span></label><input id="addr2" type="text" autocomplete="address-line2" placeholder=""><span class="err-msg"></span></div>
+        <div class="f third"><label for="city">City</label><input id="city" type="text" autocomplete="address-level2" placeholder=""><span class="err-msg"></span></div>
+        <div class="f third"><label for="state">State</label><select id="state" autocomplete="address-level1"></select><span class="err-msg"></span></div>
+        <div class="f third"><label for="zip">ZIP code</label><input id="zip" type="text" autocomplete="postal-code" placeholder="10001"><span class="err-msg"></span></div>
+        <div class="f"><label>Country</label><input value="United States" disabled></div>
+      </div>
+    </div>
+    <div class="co-step"><h3><span class="n">3</span>Delivery</h3>
+      <div class="ship-opts">
+        <label class="opt"><input type="radio" name="ship" value="standard" checked><span>Standard shipping<small>3–7 business days</small></span><b id="stdPrice">$6.95</b></label>
+        <label class="opt"><input type="radio" name="ship" value="express"><span>Express shipping<small>2–3 business days</small></span><b>$14.95</b></label>
+      </div>
+    </div>
+    <div class="co-step"><h3><span class="n">4</span>Payment</h3>
+      <div class="card-box"><div class="fields">
+        <div class="f "><label for="cardName">Name on card</label><input id="cardName" type="text" autocomplete="cc-name" placeholder=""><span class="err-msg"></span></div>
+        <div class="f"><label for="cardNum">Card number</label><div class="card-num-wrap"><input id="cardNum" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" style="width:100%"><span class="brand-tag" id="brandTag" style="display:none"></span></div><span class="err-msg"></span></div>
+        <div class="f half"><label for="cardExp">Expiry (MM / YY)</label><input id="cardExp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY"><span class="err-msg"></span></div>
+        <div class="f half"><label for="cardCvc">Security code</label><input id="cardCvc" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC" maxlength="3"><span class="err-msg"></span></div>
+      </div>
+      <div class="lock-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Card details are encrypted and processed by our payment partner. We never store your full card number.</div></div>
+    </div>
+    <button class="btn clay block" id="payBtn" type="submit" style="padding:1.1em">Pay now</button>
+    <p style="font-size:.8rem;color:var(--ink-soft);margin-top:12px">By placing your order you agree to our <a href="terms-of-service.html">Terms of Service</a>, <a href="privacy-policy.html">Privacy Policy</a> and <a href="return-policy.html">Return Policy</a>.</p>
+  </form>
+  <aside class="summary-box"><h3>In your bag</h3><div id="coItems"></div><div id="coTotals" style="margin-top:14px"></div></aside>
+</section>
+<section class="wrap" id="successView" style="display:none"></section>
+<div class="processing" id="processing" role="status" aria-live="assertive"><div><div class="spinner"></div><h3>Processing payment…</h3><p style="color:var(--ink-soft)">Please don't close this window.</p></div></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-word">homise<em>pro</em></div>
+    <div class="foot-cols">
+      <div>
+        <h4>Letters from the studio</h4>
+        <p style="max-width:28em;color:#B5AD9E">New arrivals, styling notes and members-only offers. One or two emails a month — never spam.</p>
+        <form class="inline-form" data-newsletter style="border-color:#D9D1C2" novalidate>
+          <label class="sr-only" for="nlFoot">Email address</label>
+          <input id="nlFoot" type="email" placeholder="you@email.com" style="color:#F3EDE2">
+          <button type="submit" style="color:#F3EDE2">Join</button>
+        </form>
+        <div class="form-msg" style="color:#D8A444"></div>
+      </div>
+      <div><h4>Shop</h4><ul>
+        <li><a href="shop.html">All products</a></li><li><a href="shop.html?cat=ceramics">Ceramics</a></li>
+        <li><a href="shop.html?cat=textiles">Textiles</a></li><li><a href="shop.html?cat=candles">Candles</a></li>
+        <li><a href="shop.html?cat=wall">Wall &amp; Mirrors</a></li></ul></div>
+      <div><h4>Help</h4><ul>
+        <li><a href="contact.html">Contact us</a></li><li><a href="faq.html">FAQ</a></li>
+        <li><a href="shipping-policy.html">Shipping policy</a></li><li><a href="return-policy.html">Returns &amp; refunds</a></li>
+        <li><a href="about.html">Our story</a></li></ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="terms-of-service.html">Terms of service</a></li>
+        <li><a href="cookie-policy.html">Cookie policy</a></li><li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="privacy-policy.html#ccpa">Do Not Sell or Share My Info</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> HomisePro. All rights reserved. · <a href="mailto:support@homisepro.com" style="text-decoration:none">support@homisepro.com</a></span>
+      <div class="pay-pills" aria-label="Accepted payment methods"><span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>DISCOVER</span></div>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping bag">
+  <div class="drawer-head"><h3>Your bag</h3><button class="x-btn" aria-label="Close bag">✕</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookie preferences">
+  <p><b>A quick note on cookies.</b> We use essential cookies to run your bag and checkout. With your OK, we'd also use analytics cookies to improve the store. <a href="cookie-policy.html">Learn more</a></p>
+  <div class="row"><button class="btn" data-cookie="all">Accept all</button><button class="btn ghost" data-cookie="essential">Essential only</button></div>
+</div>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
