@@ -403,3 +403,6 @@ details.acc ul{padding-left:18px;margin:0}
 /* 404 */
 .nf{text-align:center;padding:120px 0}
 .nf .big{font-family:var(--serif);font-size:clamp(7rem,20vw,14rem);line-height:.9;color:var(--clay);font-style:italic}
+
+.foot-address{margin-top:48px;font-style:normal;font-size:.85rem;line-height:1.7;color:#B5AD9E}.foot-address strong{color:#F3EDE2;font-weight:600}.foot-address a{color:#F3EDE2}
+.foot-address+.foot-bottom{margin-top:20px}
